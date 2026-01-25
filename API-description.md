@@ -156,8 +156,8 @@ Steam Web API (specifically IEconService and IInventoryService). Rest-like HTTP 
 
 Documentation:
 
-https://partner.steamgames.com/doc/webapi_overview 
-https://developer.valvesoftware.com/wiki/Steam_Web_API/IEconService 
+https://partner.steamgames.com/doc/webapi_overview </>
+https://developer.valvesoftware.com/wiki/Steam_Web_API/IEconService </>
 https://partner.steamgames.com/doc/webapi/iinventoryservice 
 
 ---
