@@ -148,11 +148,11 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 Steam Web API (specifically IEconService and IInventoryService). Rest-like HTTP service. It classifies as a web API that exposes data via HTTP GET and POST request and typically returns the data in JSON format. It offers clients the ability to retrieve user's inventories, check the status items and manage trade offers. The API acts as a secure middleman that verifies ownership and safely transfers items between users at the same time. Trade happens only if ETradeOfferState shows that both parties have agreed on the trade. 
  
-Example: Primary client is Steam desktop app or steam's own site: 
+**Example**: Primary client is Steam desktop app or steam's own site: 
 
-GET: When a user opens their inventory, the client sends a GET request to the api "GetInventory" to fetch the list of items and their images to render them in the UI. 
+**GET**: When a user opens their inventory, the client sends a GET request to the api "GetInventory" to fetch the list of items and their images to render them in the UI. 
  
-	POST: If a user decides ot cancel a trade, the client sends a POST request to "IEconService/CancelTradeOffer/v1". This request includes "tradeofferid" to tell the API which transaction to abort. 
+**POST**: If a user decides ot cancel a trade, the client sends a POST request to "IEconService/CancelTradeOffer/v1". This request includes "tradeofferid" to tell the API which transaction to abort. 
 
 Documentation: 
 https://partner.steamgames.com/doc/webapi_overview 
