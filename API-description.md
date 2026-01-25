@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+On this platform users can trade games for other games. The users can list their games that they want to trade. They post name, a description and an image of the game to the trading hub. On trading hub, other users can observe games in the game pool, and suggest a game, that they have uploaded, in return for the trade. If two users agree with the trade, the two games are delisted from the service.
 
 ---
 
@@ -89,7 +89,16 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+The API handles users listing their games to the service by storing the data into a database and the images to file system on the server. From database the API fetches the information and sends the information for the users to observe on their client. To distinguish the users from each other, the users need to sign up and login to the service. When the login credentials are sent from the client, the API handles the login by verifying user information stored on the database. When users agree on the trade, both users uploaded games are removed from the database.  
+ 
+Key actors: 
+- Users (have client to send data to the API) 
+- API (handles messages from users, compares and fetches data from database and file system, responds according to the requests) 
+- Database (Stores user information (credentials, posted games)) 
+- File system (stores image files to the server which are presented to the users based on database IDs to find corresponding images)
+
+
+<img width="526" height="588" alt="diagram" src="https://github.com/user-attachments/assets/a0194612-f8b9-4956-a8ac-224daf98069d" />
 
 ---
 
@@ -106,9 +115,17 @@ Describe at least one client and one service that could use your Web API. You mu
 </details>
 
 ---
+*API uses*
+-Client sends data to the API (human to machine service via user interface (the game trade hub)) 
+-API stores the data to the database (machine to machine service) 
+-API fetches data from the database (machine to machine)
+-API now sends the data back to clients requesting the stored data (human to machine service)
+-API removes data from database (M2M)
 
-:pencil2: *Write your text here*
-
+*Second service* 
+-The second service (M2M) sends a request to API to fetch trade logs.
+-API retrieves the data and sends a list of successful trades (Categorized physical or digital, both can be queried as well). 
+-The service counts and updates public statistics.
 
 
 ## Related work
@@ -129,9 +146,18 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
+Steam Web API (specifically IEconService and IInventoryService). Rest-like HTTP service. It classifies as a web API that exposes data via HTTP GET and POST request and typically returns the data in JSON format. It offers clients the ability to retrieve user's inventories, check the status items and manage trade offers. The API acts as a secure middleman that verifies ownership and safely transfers items between users at the same time. Trade happens only if ETradeOfferState shows that both parties have agreed on the trade. 
+ 
+Example: Primary client is Steam desktop app or steam's own site: 
 
+GET: When a user opens their inventory, the client sends a GET request to the api "GetInventory" to fetch the list of items and their images to render them in the UI. 
+ 
+	POST: If a user decides ot cancel a trade, the client sends a POST request to "IEconService/CancelTradeOffer/v1". This request includes "tradeofferid" to tell the API which transaction to abort. 
 
-:pencil2: *Write your text here*
+Documentation: 
+https://partner.steamgames.com/doc/webapi_overview 
+https://developer.valvesoftware.com/wiki/Steam_Web_API/IEconService 
+https://partner.steamgames.com/doc/webapi/iinventoryservice 
 
 ---
 
