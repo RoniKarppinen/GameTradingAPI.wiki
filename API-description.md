@@ -116,16 +116,16 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 *API uses*
--Client sends data to the API (human to machine service via user interface (the game trade hub)) 
--API stores the data to the database (machine to machine service) 
--API fetches data from the database (machine to machine)
--API now sends the data back to clients requesting the stored data (human to machine service)
--API removes data from database (M2M)
+- Client sends data to the API (human to machine service via user interface (the game trade hub)) 
+- API stores the data to the database (machine to machine service) 
+- API fetches data from the database (machine to machine)
+- API now sends the data back to clients requesting the stored data (human to machine service)
+- API removes data from database (M2M)
 
 *Second service* 
--The second service (M2M) sends a request to API to fetch trade logs.
--API retrieves the data and sends a list of successful trades (Categorized physical or digital, both can be queried as well). 
--The service counts and updates public statistics.
+- The second service (M2M) sends a request to API to fetch trade logs.
+- API retrieves the data and sends a list of successful trades (Categorized physical or digital, both can be queried as well). 
+- The service counts and updates public statistics.
 
 
 ## Related work
