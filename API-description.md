@@ -92,11 +92,11 @@ This section is important because it outlines the concepts that you will later i
 The API handles users listing their games to the service by storing the data into a database and the images to file system on the server. From database the API fetches the information and sends the information for the users to observe on their client. To distinguish the users from each other, the users need to sign up and login to the service. When the login credentials are sent from the client, the API handles the login by verifying user information stored on the database. When users agree on the trade, both users uploaded games are removed from the database.  
  
 Key actors: 
-- Users (have client to send data to the API) 
-- API (handles messages from users, compares and fetches data from database and file system, responds according to the requests) 
+- Users (Have client to send data to the API) 
+- API Handles messages from users, compares and fetches data from database and file system, responds according to the requests) 
 - Database (Stores user information (credentials, posted games)) 
-- File system (stores image files to the server which are presented to the users based on database IDs to find corresponding images)
-
+- File system (Stores image files to the server which are presented to the users based on database IDs to find corresponding images)
+- Second service (Fetches the trade logs and return the list of successful trades)
 
 <img width="526" height="588" alt="diagram" src="https://github.com/user-attachments/assets/a0194612-f8b9-4956-a8ac-224daf98069d" />
 
