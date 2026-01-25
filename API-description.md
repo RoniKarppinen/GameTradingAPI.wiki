@@ -154,9 +154,11 @@ Steam Web API (specifically IEconService and IInventoryService). Rest-like HTTP 
  
 **POST**: If a user decides ot cancel a trade, the client sends a POST request to "IEconService/CancelTradeOffer/v1". This request includes "tradeofferid" to tell the API which transaction to abort. 
 
-Documentation: 
+Documentation:
 https://partner.steamgames.com/doc/webapi_overview 
+
 https://developer.valvesoftware.com/wiki/Steam_Web_API/IEconService 
+
 https://partner.steamgames.com/doc/webapi/iinventoryservice 
 
 ---
