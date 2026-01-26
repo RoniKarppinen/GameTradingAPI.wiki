@@ -181,5 +181,6 @@ https://partner.steamgames.com/doc/webapi/iinventoryservice
 |Initial description document|Minttu Ukkola|2h| 
 |Diagram|Minttu Ukkola|1h| 
 |Communicating with the team|Minttu Ukkola|1h| 
-|||| 
+|Description document|Dain Han|1.5h|
+|Communicating with the team|Dain Han|1h|
 |||| 
