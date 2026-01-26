@@ -178,8 +178,8 @@ https://partner.steamgames.com/doc/webapi/iinventoryservice
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Initial description document|Minttu Ukkola|2h| 
+|Diagram|Minttu Ukkola|1h| 
+|Communicating with the team|Minttu Ukkola|1h| 
 |||| 
 |||| 
