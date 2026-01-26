@@ -185,4 +185,7 @@ https://partner.steamgames.com/doc/webapi/iinventoryservice
 |Communicating with the team|Dain Han|1h|
 |Description document|Luan Trieu|1h|
 |Communicating with the team|Luan Trieu|1h|
+|Initializing repo and wiki|Roni Karppinen|1h|
+|Reviewing and writing document|Roni Karppinen|0.5h|
+|Communicating with the team|Roni Karppinen|0.5h|
 |||| 
