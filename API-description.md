@@ -183,4 +183,6 @@ https://partner.steamgames.com/doc/webapi/iinventoryservice
 |Communicating with the team|Minttu Ukkola|1h| 
 |Description document|Dain Han|1.5h|
 |Communicating with the team|Dain Han|1h|
+|Description document|Luan Trieu|1h|
+|Communicating with the team|Luan Trieu|1h|
 |||| 
