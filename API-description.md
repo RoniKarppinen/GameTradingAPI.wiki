@@ -60,6 +60,8 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
+Gaming is an expensive hobby. While many people play non-physical games, physical games are commonly used especially on game consoles. Game trade API seeks to offer cheaper way for users to experience as many games as possible. Users simply buys the first game they want to play, and then continue trading games on the Game trade platform without having to first sell and then buy a new game. 
+
 On this platform users can trade games for other games. The users can list their games that they want to trade. They post name, a description and an image of the game to the trading hub. On trading hub, other users can observe games in the game pool, and suggest a game, that they have uploaded, in return for the trade. If two users agree with the trade, the two games are delisted from the service.
 
 ---
