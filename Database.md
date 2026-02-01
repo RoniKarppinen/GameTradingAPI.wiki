@@ -78,13 +78,36 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 ---
 
 :pencil2: *The table can have the following structure*
+Table **Users**:
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id | Integer | Must be positive and unique | Unique identifier for the user | Primary key, auto-increment and unique | Referenced in tables _ and _|
 |username | String | Max 40 characters | The name of the user | Unique, not null | None| 
 |email|String|Valid email|Contact email for the user| Unique, not null | None| 
-|password(_hash?)|String|Maxa ? characters|The password of user (should it be hashed)| Not null (if hashed)|None| 
+|password(_hash?)|String|Maxa ? characters|The password of user (should it be hashed)| Not null (if hashed)|None|
+
+Table **Games**:
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id | Integer | Must be positive and unique | Unique identifier for the game listing | Primary key, auto-increment and unique | None |
+|title | String | Max 100 characters | The name of the game | Not null | None | 
+|description| Text | Max 700 characters | User written description of the item| Nullable | None | 
+|image_path | String | Max 255 characters | File path where the image is stored on server | Nullable | None |  
+|platform | String | "Physical", "Digital" | The format of the game | Not null | None |
+|owner_id | Integer | Must exist in Users | ID of the user who listed the game | Not null | Foreign key: Users.id |
+
+Table **TradeLogs**:
+| **Name | **Type** | **Restrictions** | **Description** | **Characteristics** | **Relations** |
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+| id | Integer| Must be positive and unique | Unique identifier for the trade record | Primary key, auto-increment and unique | None |
+| timestamp | DateTime | Valid datetime format | Exact time the trade was finalized | Defaults to current UTC time | None |
+| user_a_id |  Integer | Must exist in Users or NULL | ID of the first participant in the trade | Nullable | Foreign key: Users.id |
+| user_b_id |  Integer | Must exist in Users or NULL | ID of the second participant in the trade | Nullable | Foreign key: Users.id |
+| game_a_title |  String  | Max 100 characters | Snapshot of game name traded by User A  | Not null | None |
+| game_b_title |  String  | Max 100 characters | Snapshot of game name traded by User B  | Not null | None |
+|  game_a_type |  String  | "Physical", "Digital" | Snapshot of game type from User A | Not null | None |
+|  game_b_type |  String  | "Physical", "Digital" | Snapshot of game type from User B | Not null | None |
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
