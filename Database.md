@@ -81,10 +81,10 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Integer|Must be positive and unique|Unique identifier for the user|Primary key, auto-increment and unique| Referenced in tables _ and _|
-|username|String|Max 40 characters|The name of the user|None| 
-|email|String|Valid email|Contact email for the user| None| 
-|password(_hash?)|String|Maxa ? characters|The password of user (should it be hashed)|None| 
+|id | Integer | Must be positive and unique | Unique identifier for the user | Primary key, auto-increment and unique | Referenced in tables _ and _|
+|username | String | Max 40 characters | The name of the user | Unique, not null | None| 
+|email|String|Valid email|Contact email for the user| Unique, not null | None| 
+|password(_hash?)|String|Maxa ? characters|The password of user (should it be hashed)| Not null (if hashed)|None| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
