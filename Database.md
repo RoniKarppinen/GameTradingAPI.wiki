@@ -82,10 +82,10 @@ Table **Users**:
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id | Integer | Must be positive and unique | Unique identifier for the user | Primary key, auto-increment and unique | Referenced in tables _ and _|
+|id | Integer | Must be positive and unique | Unique identifier for the user | Primary key, auto-increment and unique | Referenced in tables Games and Trades|
 |username | String | Max 40 characters | The name of the user | Unique, not null | None| 
 |email|String|Valid email|Contact email for the user| Unique, not null | None| 
-|password(_hash?)|String|Maxa ? characters|The password of user (should it be hashed)| Not null (if hashed)|None|
+|password|String|Max 40 characters|The password of user)| Not null |None|
 
 Table **Games**:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
@@ -94,20 +94,23 @@ Table **Games**:
 |title | String | Max 100 characters | The name of the game | Not null | None | 
 |description| Text | Max 700 characters | User written description of the item| Nullable | None | 
 |image_path | String | Max 255 characters | File path where the image is stored on server | Nullable | None |  
-|platform | String | "Physical", "Digital" | The format of the game | Not null | None |
+| is_digital | Boolean | True or False | The format of the game, True means that game is digital | Not null | None |
 |owner_id | Integer | Must exist in Users | ID of the user who listed the game | Not null | Foreign key: Users.id |
 
-Table **TradeLogs**:
+Table **Trades**:
 | **Name | **Type** | **Restrictions** | **Description** | **Characteristics** | **Relations** |
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 | id | Integer| Must be positive and unique | Unique identifier for the trade record | Primary key, auto-increment and unique | None |
 | timestamp | DateTime | Valid datetime format | Exact time the trade was finalized | Defaults to current UTC time | None |
-| user_a_id |  Integer | Must exist in Users or NULL | ID of the first participant in the trade | Nullable | Foreign key: Users.id |
-| user_b_id |  Integer | Must exist in Users or NULL | ID of the second participant in the trade | Nullable | Foreign key: Users.id |
-| game_a_title |  String  | Max 100 characters | Snapshot of game name traded by User A  | Not null | None |
-| game_b_title |  String  | Max 100 characters | Snapshot of game name traded by User B  | Not null | None |
-|  game_a_type |  String  | "Physical", "Digital" | Snapshot of game type from User A | Not null | None |
-|  game_b_type |  String  | "Physical", "Digital" | Snapshot of game type from User B | Not null | None |
+| status | String | "Pending", "Accepted", "Declined" | Current state of the trade | Defaults to "Pending" | None |
+| sender_id |  Integer | Must exist in Users or NULL | User making the trade | Nullable | Foreign key: Users.id |
+| receiver_id |  Integer | Must exist in Users or NULL | User receivinh the trade | Nullable | Foreign key: Users.id |
+| sender_game_title |  String  | Max 100 characters | Title of offered game  | Not null | None |
+| sender_game_id |  Integer  | Must exist in Games or NULL | ID of offered game | Not null | Foreign key: Games.id |
+| receiver_game_title |  String  | Max 100 characters | Title of wanted game  | Not null | None |
+| receiver_game_id |  Integer  | Must exist in Games or NULL | ID of wanted game | Not null | Foreign key: Games.id |
+|  sender_game_type |  Boolena  | True or False | If it is True, game is digital (Otherwise physical) | Not null | None |
+|  receiver_game_type |  String  | "Physical", "Digital" | If it is True, game is digital (Otherwise physical)  | Not null | None |
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
