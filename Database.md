@@ -109,8 +109,8 @@ Table **Trades**:
 | sender_game_id |  Integer  | Must exist in Games or NULL | ID of offered game | Not null | Foreign key: Games.id |
 | receiver_game_title |  String  | Max 100 characters | Title of wanted game  | Not null | None |
 | receiver_game_id |  Integer  | Must exist in Games or NULL | ID of wanted game | Not null | Foreign key: Games.id |
-|  sender_game_type |  Boolena  | True or False | If it is True, game is digital (Otherwise physical) | Not null | None |
-|  receiver_game_type |  String  | "Physical", "Digital" | If it is True, game is digital (Otherwise physical)  | Not null | None |
+|  sender_game_type |  Boolean | True or False | If it is True, game is digital (Otherwise physical) | Not null | None |
+|  receiver_game_type |  Boolean | True or False | If it is True, game is digital (Otherwise physical)  | Not null | None |
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
