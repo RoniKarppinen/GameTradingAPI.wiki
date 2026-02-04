@@ -103,8 +103,8 @@ Table **Trades**:
 | id | Integer| Must be positive and unique | Unique identifier for the trade record | Primary key, auto-increment and unique | None |
 | timestamp | DateTime | Valid datetime format | Exact time the trade was finalized | Defaults to current UTC time | None |
 | status | String | "Pending", "Accepted", "Declined" | Current state of the trade | Defaults to "Pending" | None |
-| sender_id |  Integer | Must exist in Users or NULL | User making the trade | Nullable | Foreign key: Users.id |
-| receiver_id |  Integer | Must exist in Users or NULL | User receivinh the trade | Nullable | Foreign key: Users.id |
+| sender_id |  Integer | Must exist in Users or NULL | User making the trade | Not null | Foreign key: Users.id |
+| receiver_id |  Integer | Must exist in Users or NULL | User receivinh the trade | Not null | Foreign key: Users.id |
 | sender_game_title |  String  | Max 100 characters | Title of offered game  | Not null | None |
 | sender_game_id |  Integer  | Must exist in Games or NULL | ID of offered game | Not null | Foreign key: Games.id |
 | receiver_game_title |  String  | Max 100 characters | Title of wanted game  | Not null | None |
