@@ -83,7 +83,7 @@ Table
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id | Integer | Must be positive and unique | Unique identifier for the user | Primary key, auto-increment and unique | None |
+|id | Integer | Must be positive and unique | Unique identifier for the user | Primary key, auto-increment and unique | Referenced by Games.owner_id |
 |username | String | Max 40 characters | The name of the user | Unique, not null | None | 
 |email|String|Valid email|Contact email for the user| Unique, not null | None | 
 |password|String|Max 40 characters|The password of user| Not null | None |
@@ -93,7 +93,7 @@ Table
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id | Integer | Must be positive and unique | Unique identifier for the game listing | Primary key, auto-increment and unique | None |
+|id | Integer | Must be positive and unique | Unique identifier for the game listing | Primary key, auto-increment and unique | Referenced by Trades.sender_game_id, Trades.receiver_game_id  |
 |title | String | Max 100 characters | The name of the game | Not null | None | 
 |description| Text | Max 700 characters | User written description of the item| Nullable | None | 
 |image_path | String | Max 255 characters | File path where the image is stored on server | Nullable | None |  
