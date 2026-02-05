@@ -107,6 +107,9 @@ Table **Trades**:
 | sender_game_id |  Integer  | Must exist in Games or NULL | ID of offered game | Not null | Foreign key: Games.id |
 | receiver_game_id |  Integer  | Must exist in Games or NULL | ID of wanted game | Not null | Foreign key: Games.id |
 
+Diagram of the database:
+
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
