@@ -109,8 +109,7 @@ Table **Trades**:
 
 Diagram of the database:
 
-
-<img width="1231" height="394" alt="database" src="https://github.com/user-attachments/assets/7a1a73f6-5463-4d24-8f4f-b69ac30a259e" />
+<img width="1181" height="385" alt="database" src="https://github.com/user-attachments/assets/ae9b7f69-f229-4f46-9861-dcc773b10559" />
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
