@@ -159,7 +159,7 @@ Diagram of the database:
 
 Gemini 3 Thinking model was used to convert the database design into Markdown table format, the prompt:
 
-" I will give you three tables, format them into this format and also add backticks so I can copy it directly
+```I will give you three tables, format them into this format and also add backticks so I can copy it directly
 
 ###
 
@@ -223,12 +223,12 @@ status, String, "Pending", "Accepted", "Declined", Current state of the trade, D
 
 sender_game_id,  Integer , Must exist in Games or NULL, ID of offered game, Not null, Foreign key: Games.id
 
-receiver_game_id,  Integer , Must exist in Games or NULL, ID of wanted game, Not null, Foreign key: Games.id"
+receiver_game_id,  Integer , Must exist in Games or NULL, ID of wanted game, Not null, Foreign key: Games.id```
 
 
 In addition, the Gemini 3 Thinking model was used to generate the correct DBML syntax from the tables we designed ourselves for the diagram, the prompt:
 
-"""
+```
 I will give you three tables, format them into DBML syntax
 
 
@@ -276,7 +276,7 @@ I will give you three tables, format them into DBML syntax
 
 | sender_game_id | Integer | Must exist in Games or NULL | ID of offered game | Not null | Foreign key: Games.id |
 
-| receiver_game_id | Integer | Must exist in Games or NULL | ID of wanted game | Not null | Foreign key: Games.id | """
+| receiver_game_id | Integer | Must exist in Games or NULL | ID of wanted game | Not null | Foreign key: Games.id |```
 
 
 ---
