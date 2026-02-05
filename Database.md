@@ -77,8 +77,9 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: *The table can have the following structure*
-Table **Users**:
+
+Table 
+**Users**:
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -87,7 +88,9 @@ Table **Users**:
 |email|String|Valid email|Contact email for the user| Unique, not null | None| 
 |password|String|Max 40 characters|The password of user| Not null |None|
 
-Table **Games**:
+Table 
+**Games**:
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id | Integer | Must be positive and unique | Unique identifier for the game listing | Primary key, auto-increment and unique | None |
@@ -98,7 +101,10 @@ Table **Games**:
 | is_traded | Boolean | True or False | Has the game been traded | Defaults to False | None |
 |owner_id | Integer | Must exist in Users | ID of the user who listed the game | Not null | Foreign key: Users.id |
 
-Table **Trades**:
+
+Table 
+**Trades**:
+
 | **Name** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Relations** |
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 | id | Integer| Must be positive and unique | Unique identifier for the trade record | Primary key, auto-increment and unique | None |
@@ -110,9 +116,6 @@ Table **Trades**:
 Diagram of the database:
 
 <img width="1181" height="385" alt="database" src="https://github.com/user-attachments/assets/ae9b7f69-f229-4f46-9861-dcc773b10559" />
-
-
-:pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
 
