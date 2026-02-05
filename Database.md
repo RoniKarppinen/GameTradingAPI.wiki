@@ -158,6 +158,8 @@ Diagram of the database:
 
 
 Gemini was used to convert the database design into Markdown table format. In addition, AI was used to generate the correct DBML syntax from the tables we designed ourselves for the diagram.
+
+
 ---
 
 # Resources allocation 
