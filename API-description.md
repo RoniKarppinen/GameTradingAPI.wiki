@@ -172,6 +172,8 @@ https://partner.steamgames.com/doc/webapi/iinventoryservice
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+We did not use AI in this deliverable.
+
 ---
 
 
