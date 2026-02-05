@@ -85,7 +85,7 @@ Table **Users**:
 |id | Integer | Must be positive and unique | Unique identifier for the user | Primary key, auto-increment and unique | Referenced in tables Games and Trades|
 |username | String | Max 40 characters | The name of the user | Unique, not null | None| 
 |email|String|Valid email|Contact email for the user| Unique, not null | None| 
-|password|String|Max 40 characters|The password of user)| Not null |None|
+|password|String|Max 40 characters|The password of user| Not null |None|
 
 Table **Games**:
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
@@ -95,6 +95,7 @@ Table **Games**:
 |description| Text | Max 700 characters | User written description of the item| Nullable | None | 
 |image_path | String | Max 255 characters | File path where the image is stored on server | Nullable | None |  
 | is_digital | Boolean | True or False | The format of the game, True means that game is digital | Not null | None |
+| is_traded | Boolean | True or False | Has the game been traded | Defaults to False | None |
 |owner_id | Integer | Must exist in Users | ID of the user who listed the game | Not null | Foreign key: Users.id |
 
 Table **Trades**:
@@ -103,14 +104,9 @@ Table **Trades**:
 | id | Integer| Must be positive and unique | Unique identifier for the trade record | Primary key, auto-increment and unique | None |
 | timestamp | DateTime | Valid datetime format | Exact time the trade was finalized | Defaults to current UTC time | None |
 | status | String | "Pending", "Accepted", "Declined" | Current state of the trade | Defaults to "Pending" | None |
-| sender_id |  Integer | Must exist in Users or NULL | User making the trade | Not null | Foreign key: Users.id |
-| receiver_id |  Integer | Must exist in Users or NULL | User receivinh the trade | Not null | Foreign key: Users.id |
-| sender_game_title |  String  | Max 100 characters | Title of offered game  | Not null | None |
 | sender_game_id |  Integer  | Must exist in Games or NULL | ID of offered game | Not null | Foreign key: Games.id |
-| receiver_game_title |  String  | Max 100 characters | Title of wanted game  | Not null | None |
 | receiver_game_id |  Integer  | Must exist in Games or NULL | ID of wanted game | Not null | Foreign key: Games.id |
-|  sender_game_type |  Boolean | True or False | If it is True, game is digital (Otherwise physical) | Not null | None |
-|  receiver_game_type |  Boolean | True or False | If it is True, game is digital (Otherwise physical)  | Not null | None |
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
