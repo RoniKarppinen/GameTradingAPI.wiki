@@ -159,124 +159,74 @@ Diagram of the database:
 
 Gemini 3 Thinking model was used to convert the database design into Markdown table format, the prompt:
 
-```I will give you three tables, format them into this format and also add backticks so I can copy it directly
-
+```
+I will give you three tables, format them into this format and also add backticks so I can copy it directly
 ###
-
 | First Header | Second Header |
-
 | ------------- | ------------- |
-
 | Content Cell | Content Cell |
-
 | Content Cell | Content Cell |
-
 ###
-
-
 users
-
 Name,Type,Restrictions,Description,Characteristics,Relations
-
-
 id, Integer, Must be positive and unique, Unique identifier for the
-
-user, Primary key, auto-increment and unique, Referenced in tables Games
-
-and Trades
-
+user, Primary key, auto-increment and unique, Referenced in tables Games and Trades
 username, String, Max 40 characters, The name of the user, Unique, not null, None
-
 email, String, Valid email, Contact email for the user, Unique, not null, None
-
 password, String, Max 40 characters, The password of user, Not null, None
 
 
 games
-
 Name,Type,Restrictions,Description,Characteristics,Relations
-
 id, Integer, Must be positive and unique, Unique identifier for the game listing, Primary key, auto-increment and unique, None
-
 title, String, Max 100 characters, The name of the game, Not null, None
-
 description, Text, Max 700 characters, User written description of the item, Nullable, None
-
 image_path, String, Max 255 characters, File path where the image is stored on server, Nullable, None
-
 is_digital, Boolean, True or False, The format of the game, True means that game is digital, Not null, None
-
 is_traded, Boolean, True or False, Has the game been traded, Defaults to False, None
-
 owner_id, Integer, Must exist in Users, ID of the user who listed the game, Not null, Foreign key: Users.id
 
-
 trades
-
 Name,Type,Restrictions,Description,Characteristics,Relations
-
 id, Integer, Must be positive and unique, Unique identifier for the trade record, Primary key, auto-increment and unique, None
-
 timestamp, DateTime, Valid datetime format, Exact time the trade was finalized, Defaults to current UTC time, None
-
 status, String, "Pending", "Accepted", "Declined", Current state of the trade, Defaults to "Pending", None
-
 sender_game_id,  Integer , Must exist in Games or NULL, ID of offered game, Not null, Foreign key: Games.id
-
-receiver_game_id,  Integer , Must exist in Games or NULL, ID of wanted game, Not null, Foreign key: Games.id```
-
+receiver_game_id,  Integer , Must exist in Games or NULL, ID of wanted game, Not null, Foreign key: Games.id
+```
 
 In addition, the Gemini 3 Thinking model was used to generate the correct DBML syntax from the tables we designed ourselves for the diagram, the prompt:
 
 ```
 I will give you three tables, format them into DBML syntax
 
-
 | Name | Type | Restrictions | Description | Characteristics | Relations |
-
 | :--- | :--- | :--- | :--- | :--- | :--- |
-
 | id | Integer | Must be positive and unique | Unique identifier for the user | Primary key, auto-increment and unique | Referenced in tables Games and Trades |
-
 | username | String | Max 40 characters | The name of the user | Unique, not null | None |
-
 | email | String | Valid email | Contact email for the user | Unique, not null | None |
-
 | password | String | Max 40 characters | The password of user | Not null | None |
 
 
 | Name | Type | Restrictions | Description | Characteristics | Relations |
-
 | :--- | :--- | :--- | :--- | :--- | :--- |
-
 | id | Integer | Must be positive and unique | Unique identifier for the game listing | Primary key, auto-increment and unique | None |
-
 | title | String | Max 100 characters | The name of the game | Not null | None |
-
 | description | Text | Max 700 characters | User written description of the item | Nullable | None |
-
 | image_path | String | Max 255 characters | File path where the image is stored on server | Nullable | None |
-
 | is_digital | Boolean | True or False | The format of the game | True means that game is digital, Not null | None |
-
 | is_traded | Boolean | True or False | Has the game been traded | Defaults to False | None |
-
 | owner_id | Integer | Must exist in Users | ID of the user who listed the game | Not null | Foreign key: Users.id |
 
 
 | Name | Type | Restrictions | Description | Characteristics | Relations |
-
 | :--- | :--- | :--- | :--- | :--- | :--- |
-
 | id | Integer | Must be positive and unique | Unique identifier for the trade record | Primary key, auto-increment and unique | None |
-
 | timestamp | DateTime | Valid datetime format | Exact time the trade was finalized | Defaults to current UTC time | None |
-
 | status | String | "Pending", "Accepted", "Declined" | Current state of the trade | Defaults to "Pending" | None |
-
 | sender_game_id | Integer | Must exist in Games or NULL | ID of offered game | Not null | Foreign key: Games.id |
-
-| receiver_game_id | Integer | Must exist in Games or NULL | ID of wanted game | Not null | Foreign key: Games.id |```
+| receiver_game_id | Integer | Must exist in Games or NULL | ID of wanted game | Not null | Foreign key: Games.id |
+```
 
 
 ---
