@@ -99,7 +99,7 @@ Table **Games**:
 |owner_id | Integer | Must exist in Users | ID of the user who listed the game | Not null | Foreign key: Users.id |
 
 Table **Trades**:
-| **Name | **Type** | **Restrictions** | **Description** | **Characteristics** | **Relations** |
+| **Name** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Relations** |
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 | id | Integer| Must be positive and unique | Unique identifier for the trade record | Primary key, auto-increment and unique | None |
 | timestamp | DateTime | Valid datetime format | Exact time the trade was finalized | Defaults to current UTC time | None |
