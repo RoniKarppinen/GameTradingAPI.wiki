@@ -156,6 +156,8 @@ Diagram of the database:
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+
+Gemini was used to convert the database design into Markdown table format. In addition, AI was used to generate the correct DBML syntax from the tables we designed ourselves for the diagram.
 ---
 
 # Resources allocation 
