@@ -77,6 +77,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
+The Users table represents the users of Game trading system.
 
 Table 
 **Users**:
@@ -87,6 +88,8 @@ Table
 |username | String | Max 40 characters | The name of the user | Unique, not null | None | 
 |email|String|Valid email|Contact email for the user| Unique, not null | None | 
 |password|String|Max 40 characters|The password of user| Not null | None |
+
+The Games table represents games that are traded by users.
 
 Table 
 **Games**:
@@ -101,6 +104,8 @@ Table
 | is_traded | Boolean | True or False | Has the game been traded | Defaults to False | None |
 |owner_id | Integer | Must exist in Users | ID of the user who listed the game | Not null | Foreign key: Users.id |
 
+
+The Trades table tracks trades made by users.
 
 Table 
 **Trades**:
