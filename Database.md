@@ -83,7 +83,7 @@ Table
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id | Integer | Must be positive and unique | Unique identifier for the user | Primary key, auto-increment and unique | Referenced in tables Games and Trades|
+|id | Integer | Must be positive and unique | Unique identifier for the user | Primary key, auto-increment and unique | Foreign key: Games.owner_id |
 |username | String | Max 40 characters | The name of the user | Unique, not null | None| 
 |email|String|Valid email|Contact email for the user| Unique, not null | None| 
 |password|String|Max 40 characters|The password of user| Not null |None|
