@@ -148,21 +148,22 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
-Steam Web API (specifically IEconService and IInventoryService). Rest-like HTTP service. It classifies as a web API that exposes data via HTTP GET and POST request and typically returns the data in JSON format. It offers clients the ability to retrieve user's inventories, check the status items and manage trade offers. The API acts as a secure middleman that verifies ownership and safely transfers items between users at the same time. Trade happens only if ETradeOfferState shows that both parties have agreed on the trade. 
- 
-**Example**: Primary client is Steam desktop app or steam's own site: 
+Steam Web API (specifically IEconService and IInventoryService). It classifies as a web API that exposes data via HTTP GET and POST request and typically returns the data in JSON format. It follows an RPC Style. It offers clients the ability to retrieve user's inventories, check the status of items and manage trade offers. The API acts as a secure middleman that verifies ownership and safely transfers items between users at the same time. Trade happens only if ETradeOfferState shows that both parties have agreed on the trade.
 
-**GET**: When a user opens their inventory, the client sends a GET request to the api "GetInventory" to fetch the list of items and their images to render them in the UI. 
- 
-**POST**: If a user decides ot cancel a trade, the client sends a POST request to "IEconService/CancelTradeOffer/v1". This request includes "tradeofferid" to tell the API which transaction to abort. 
+This classification is justified by its URL structure, which follows the pattern of `/<interface>/<method>/v<version>/`. For example, to cancel a trade, you do not send a DELETE request, instead you send a POST request to IEconService/CancelTradeOffer/v1.
+
+Example client: Third-party web application where users can view and manage their active trades.
+How the client uses the API:
+* Retrieving trades (GET): When the user logs into their application to check their pending trades, the client needs to fetch the current data.
+  * The client sends a GET request to  IEconService/GetTradeOffers/v1. It includes the user’s API key and the parameter get_received_offers=1. The API then returns a JSON object containing a list of trade_offer objects, which the client parses to display the list.
+* Cancelling a trade (POST): If the user wants to cancel a trade they previously sent.
+  * The client sends a POST request to IEconService/CancelTradeOffer/v1, including the specific tradeofferid. The API receives the call and validates that the API key matches the trade owner. If valid, it updates the trade’s state to “Canceled” in the database.
 
 Documentation:
+* https://partner.steamgames.com/doc/webapi_overview
+* https://developer.valvesoftware.com/wiki/Steam_Web_API/IEconService
+* https://partner.steamgames.com/doc/webapi/iinventoryservice
 
-https://partner.steamgames.com/doc/webapi_overview
-
-https://developer.valvesoftware.com/wiki/Steam_Web_API/IEconService
-
-https://partner.steamgames.com/doc/webapi/iinventoryservice 
 
 ---
 
@@ -185,8 +186,8 @@ We did not use AI in this deliverable.
 |Communicating with the team|Minttu Ukkola|1h| 
 |Description document|Dain Han|1.5h|
 |Communicating with the team|Dain Han|1h|
-|Description document|Luan Trieu|1h|
-|Communicating with the team|Luan Trieu|1h|
+|Description document|Luan Trieu|2h|
+|Communicating with the team|Luan Trieu|1.5h|
 |Initializing repo and wiki|Roni Karppinen|1h|
 |Reviewing and writing document|Roni Karppinen|0.5h|
 |Communicating with the team|Roni Karppinen|0.5h|
