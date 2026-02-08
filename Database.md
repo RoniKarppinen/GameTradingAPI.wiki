@@ -120,7 +120,7 @@ Table
 
 Diagram of the database:
 
-<img width="1181" height="385" alt="database" src="https://github.com/user-attachments/assets/ae9b7f69-f229-4f46-9861-dcc773b10559" />
+<img width="730" height="294" alt="database" src="https://github.com/user-attachments/assets/744709a0-93b0-4a9c-9dd5-6a1a0820eaf5" />
 
 ---
 
