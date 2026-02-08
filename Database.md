@@ -80,11 +80,11 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 The Users table represents the users of Game trading system.
 
 Table 
-**Users**:
+**User**:
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id | Integer | Must be positive and unique | Unique identifier for the user | Primary key, auto-increment and unique | Referenced by Games.owner_id |
+|id | Integer | Unique | Unique identifier for the user | Primary key, auto-increment and unique | Referenced by Games.owner_id |
 |username | String | Max 40 characters | The name of the user | Unique, not null | None | 
 |email|String|Valid email|Contact email for the user| Unique, not null | None | 
 |password|String|Max 40 characters|The password of user| Not null | None |
@@ -92,11 +92,11 @@ Table
 The Games table represents games that are traded by users.
 
 Table 
-**Games**:
+**Game**:
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Relations**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id | Integer | Must be positive and unique | Unique identifier for the game listing | Primary key, auto-increment and unique | Referenced by Trades.sender_game_id, Trades.receiver_game_id  |
+|id | Integer | Unique | Unique identifier for the game listing | Primary key, auto-increment and unique | Referenced by Trades.sender_game_id, Trades.receiver_game_id  |
 |title | String | Max 100 characters | The name of the game | Not null | None | 
 |description| Text | Max 700 characters | User written description of the item| Nullable | None | 
 |image_path | String | Max 255 characters | File path where the image is stored on server | Nullable | None |  
@@ -108,11 +108,11 @@ Table
 The Trades table tracks trades made by users.
 
 Table 
-**Trades**:
+**Trade**:
 
 | **Name** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Relations** |
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-| id | Integer| Must be positive and unique | Unique identifier for the trade record | Primary key, auto-increment and unique | None |
+| id | Integer| Unique| Unique identifier for the trade record | Primary key, auto-increment and unique | None |
 | timestamp | DateTime | Valid datetime format | Exact time the trade was finalized | Defaults to current UTC time | None |
 | status | String | "Pending", "Accepted", "Declined" | Current state of the trade | Defaults to "Pending" | None |
 | sender_game_id |  Integer  | Must exist in Games or NULL | ID of offered game | Not null | Foreign key: Games.id |
