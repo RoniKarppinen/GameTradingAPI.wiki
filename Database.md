@@ -77,7 +77,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-The Users table represents the users of Game trading system.
+The Users table represents the users of game trading system.
 
 Table 
 **User**:
