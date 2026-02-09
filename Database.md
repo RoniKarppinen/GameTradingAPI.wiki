@@ -242,8 +242,8 @@ I will give you three tables, format them into DBML syntax
 # Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Reviewed Roni's database plan, suggested improvements|Minttu Ukkola|0.5h| 
+|Programming the database and population scripts|Minttu Ukkola|3h| 
+|Testing the database setup instructions|Minttu Ukkola|0.5h| 
+|Communicating with the team|Minttu Ukkola|1.5h| 
 |||| 
