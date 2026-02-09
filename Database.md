@@ -249,5 +249,8 @@ I will give you three tables, format them into DBML syntax
 |Plan the database|Roni Karppinen|2.0h| 
 |Communicating with the team|Roni Karppinen|1.5h| 
 |Creating diagram|Roni Karppinen|0.5h|
-|Fix the issues with database that others pointed out|Roni Karppinen|0.5h| 
+|Code Review|Luan Trieu|0.5h|
+|Plan the database|Luan Trieu|0.5h| 
+|Communication with the team|Luan Trieu|0.5h| 
+|Documentation regarding the API implementation|Luan Trieu|0.5h|  
 |||| 
