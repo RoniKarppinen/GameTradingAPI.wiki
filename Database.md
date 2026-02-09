@@ -86,7 +86,7 @@ Table
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id | Integer | Unique | Unique identifier for the user | Primary key, auto-increment and unique | Referenced by Games.owner_id |
 |username | String | Max 40 characters | The name of the user | Unique, not null | None | 
-|email|String|Valid email|Contact email for the user| Unique, not null | None | 
+|email|String|Valid email Max 40 characters|Contact email for the user| Unique, not null | None | 
 |password|String|Max 40 characters|The password of user| Not null | None |
 
 The Games table represents games that are traded by users.
@@ -114,7 +114,7 @@ Table
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 | id | Integer| Unique| Unique identifier for the trade record | Primary key, auto-increment and unique | None |
 | timestamp | DateTime | Valid datetime format | Exact time the trade was finalized | Defaults to current UTC time | None |
-| status | String | "Pending", "Accepted", "Declined" | Current state of the trade | Defaults to "Pending" | None |
+| status | String |Max 20 characters| "Pending", "Accepted", "Declined" | Current state of the trade | Defaults to "Pending" | None |
 | sender_game_id |  Integer  | Must exist in Games or NULL | ID of offered game | Not null | Foreign key: Games.id |
 | receiver_game_id |  Integer  | Must exist in Games or NULL | ID of wanted game | Not null | Foreign key: Games.id |
 
