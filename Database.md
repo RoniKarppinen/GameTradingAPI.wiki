@@ -246,4 +246,8 @@ I will give you three tables, format them into DBML syntax
 |Programming the database and population scripts|Minttu Ukkola|3h| 
 |Testing the database setup instructions|Minttu Ukkola|0.5h| 
 |Communicating with the team|Minttu Ukkola|1.5h| 
+|Plan the database|Roni Karppinen|2.0h| 
+|Communicating with the team|Roni Karppinen|1.5h| 
+|Creating diagram|Roni Karppinen|0.5h|
+|Fix the issues with database that others pointed out|Roni Karppinen|0.5h| 
 |||| 
