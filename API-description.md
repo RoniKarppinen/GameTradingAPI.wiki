@@ -113,7 +113,7 @@ Trade request
 
 Trade request contains information about two games to be traded between two different users. Trade request is resolved when one of the users decline or if both users accept the trade proposal.
 
-Relationships
+Relations
 -	User can own zero or multiple games.
 -	User can create zero or more trade listings.
 -	Game can be in zero or one trade listing.
