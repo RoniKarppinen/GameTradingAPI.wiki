@@ -91,9 +91,9 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-Main concepts 
+##Main concepts 
 
-User
+#User
 
 A person registered to Game Trade platform that is willing to trade one of their existing games for another user’s game. User has a profile which contains basic information about the user and collection of owned games. A user can list their games, accept or decline trade offers, and delist their listed games.
 
