@@ -93,16 +93,26 @@ This section is important because it outlines the concepts that you will later i
 
 Main concepts 
 
-User 
+User
+
 A person registered to Game Trade platform that is willing to trade one of their existing games for another user’s game. User has a profile which contains basic information about the user and collection of owned games. A user can list their games, accept or decline trade offers, and delist their listed games.
+
 Game
+
 Game is physical or digitally distributed video game owned by a user. The game has a name, description, picture and information if it is physical or digital. A game be listed to and delisted from the platform as a trade listing.
+
 Trade hub
+
 Trade hub represents all games currently available. It contains all active trade listings and allows users to browse listed games.
+
 Trade listing
+
 Trade listing represents a listed game and the related owner. One listing contains information about the game and its user. Trade listing can be removed by the user.
+
 Trade request
+
 Trade request contains information about two games to be traded between two different users. Trade request is resolved when one of the users decline or if both users accept the trade proposal.
+
 Relationships
 -	User can own zero or multiple games.
 -	User can create zero or more trade listings.
@@ -130,22 +140,28 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 API consumers
+
 Client: Web application for game trading
+
 A web-based application for users to interact with Game Trade platform. From this application the users can register and manage their game trades. 
 Some client use cases:
+
 User can:
 - Browse games available on Trade hub.
 - Upload their games as trade listings by providing name, description and image.
 - Send trade requests by selecting their own game in exchange for another user’s game
 - Accept or decline active trade requests
+
 Client uses API to perform these operations:
-	- When browsing the Trade hub, client requests list of all trade listings from the API
+- When browsing the Trade hub, client requests list of all trade listings from the API
 - When a user lists a game, the client sends the game information to the API. The API   then stores the data on the database. 
 - When user sends a trade request targeting the other users trade listing, the API forms a trade request connecting two trade listings.
 - When trade request is accepted, client sends decision to the API, which updates the state of the related trade request removing the involved trade listing and trade request if trade is successful.
 
 Second service: Trade statistics
+
 Machine-to-machine service used to track successful trades. This service keeps count of successful trades happened on the Game Trade platform. The statistics can be viewed via different endpoint.
+
 Some use cases:
 Service can:
 - Retrieve information about completed trades from the API.
