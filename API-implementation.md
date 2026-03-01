@@ -59,7 +59,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |User Registration       |/api/users/              |Registers a new user with a unique username and email.                      |POST                      |Yes (UserRegistration)             |
 |User Delete       |/api/users/delete/              |Deletes a user account and the games associated with the user if a game hasn't been traded                      |DELETE                      |Yes (UserDelete)             |
 |Game Collection       |/api/games/              |Lists all untraded games currently available.                      |GET                      |Yes (GameCollection)             |
-|User Game Listing       |/api/user/<user:user>/games/              |Lists, creates, or deletes game listings for a specific user.                      |GET, POST, DELETE                      |Yes(UserGameListing)             |
+|User Game Listing       |/api/user/<user:user>/games/              |Lists, creates, or deletes game listings for a specific user.                      |GET, POST, DELETE                      |Yes (UserGameListing)             |
 |Game Item       |/api/games/<game:game>/              |Retrieves information about a specific game by its ID.                      |GET                      |Yes (GameItem)             |
 |Send Trade Request       |/api/trades/              |Creates a new trade request                    |POST                      |Yes (SendTradeRequest)             |
 |Trade Item       |/api/trades/<trade:trade>/              |Updates the status of an existing trade (Pending, Accepted, Declined)                      |PUT                      |Yes (TradeItem)            |
@@ -157,8 +157,19 @@ Explain briefly how your API meets REST principles. Focus specially in presentin
 </details>
 
 ---
+Addressability:
+* Every resource in the system is uniquely identifiable through a specific URI. For example, a specific game is uniquely addressed at /api/games/<game>/ and a specific user's inventory is addressed at ```/api/user/<user>/games/```.
 
-:pencil2: *Write your text here*
+Uniform Interface:
+* We used standard HTTP methods across all endpoints
+   * Get: Retrieves resource
+   * Post: Creates new resources (e,g,. ```POST /api/trades/``` creates a new trade request)
+   * Put: Modifies an existing resource
+   * Delete: e.g., ```DELETE /api/users/<username>/``` deletes a user account
+
+Statelessness: The server does not store client session state between requests. Every HTTP request contains all necessary context and data required for the server to process it independently.
+
+Connectedness: Basic connectedness on resource creation: When a new user, game, or trade is created using ```POST```, the server responds with a ```201``` status and a location header pointing to the exact URI of the new resource. However our standard JSON representation doesn't include hypermedia links.
 
 ---
 
@@ -187,7 +198,16 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+We used Werkzeug URL converters (BaseConverter) to automatically query the database and turn the URL variables into SQLAlchemy objects before they hit route methods.
+
+URL Parameters:
+* ```<user:user>```, ```UserConverter```,
+   * ```username``` (String). The converter queries the ```User``` model for this exact username and passes the fully populated ```User``` object to the endpoint.
+* ```<game:game>```, ```GameConverter```
+   * ```id``` (Integer) -> Returns Game object.
+* ```<trade:trade>```, ```TradeConverter```,
+   * id (Integer) -> Returns Trade object.
+* ```<string:username>```, built-in string converter
 
 ---
 
@@ -204,7 +224,11 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+We used ```jsonschema``` to validate all ```POST```, ```PUT``` and ```DELETE``` requests before the yreach the database.
+* User registration: Requires ```username```, ```email``` and ```password```. Standard email formatting enforced.
+* Game listings: ```POST``` requires ```title``` and ```is_digital``` to  keep entries clean. ```Delete``` requires and ```id``` to prevent type mismatches
+* Trade requests: Requires ```send_game_id``` and ```receiver_game_id``` as strictly typed integers to securely match primary keys.
+* Trade status updates: Requires ```status```. Used ```enum``` constraint ([```"Pending, "Accepted", "Declined"```]) so the system processes only valid trade states.
 
 ---
 
@@ -246,16 +270,15 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+We have used Gemini Fast to generate docstring template using the prompt "Generate python docstring template with description, inputs, outputs and exceptions"
 
 ---
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
+|API Implementation|Luan Trieu|3h| 
+|Wiki writing|Luan Trieu|1h| 
 |||| 
 |||| 
-|||| 
-|||| 
-
 
