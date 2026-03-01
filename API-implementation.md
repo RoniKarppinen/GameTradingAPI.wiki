@@ -56,8 +56,15 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
+|User Registration       |/api/users/              |Registers a new user with a unique username and email.                      |POST                      |Yes (UserRegistration)             |
+|User Delete       |/api/users/delete/              |Deletes a user account and the games associated with the user if a game hasn't been traded                      |DELETE                      |Yes (UserDelete)             |
+|Game Collection       |/api/games/              |Lists all untraded games currently available.                      |GET                      |Yes (GameCollection)             |
+|User Game Listing       |/api/user/<user:user>/games/              |Lists, creates, or deletes game listings for a specific user.                      |GET, POST, DELETE                      |Yes(UserGameListing)             |
+|Game Item       |/api/games/<game:game>/              |Retrieves information about a specific game by its ID.                      |GET                      |Yes (GameItem)             |
+|Send Trade Request       |/api/trades/              |Creates a new trade request                    |POST                      |Yes (SendTradeRequest)             |
+|Trade Item       |/api/trades/<trade:trade>/              |Updates the status of an existing trade (Pending, Accepted, Declined)                      |PUT                      |Yes (TradeItem)            |
+|Login ||||Not yet|
+
 
 ---
 
