@@ -320,7 +320,7 @@ Write me a pytest template. Use this code snippet as a base:
 |Communicating with team|Luan Trieu|1h|
 |Validating others code and wiki texts|Luan Trieu|1.5h|
 |Writing the tests|Luan Trieu|3h|
-|Fixing linter bugs|Roni Karppinen|1h|
+|Fixing linter bugs|Luan Trieu|1h|
 |Communicating with team|Roni Karppinen|1.5h|
 |Validating others code and wiki texts|Roni Karppinen|1.5h|
 |API Implementation|Roni Karppinen|3h|
