@@ -282,6 +282,6 @@ We have used Gemini Fast to generate docstring template using the prompt "Genera
 |Communicating with team|Roni Karppinen|1.5h|
 |Validating other's code and wiki texts|Roni Karppinen|1.5h|
 |API Implementation|Roni Karppinen|3h| 
-|||| 
-|||| 
+|API Implementation and fixes|Minttu Ukkola|10h| 
+|Communicating with the team|Minttu Ukkola|1h|
 
