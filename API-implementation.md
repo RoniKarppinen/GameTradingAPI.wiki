@@ -318,8 +318,10 @@ Write me a pytest template. Use this code snippet as a base:
 |API Implementation|Luan Trieu|3h| 
 |Wiki writing|Luan Trieu|1h| 
 |Communicating with team|Roni Karppinen|1.5h|
-|Validating other's code and wiki texts|Roni Karppinen|1.5h|
-|API Implementation|Roni Karppinen|3h| 
+|Validating others code and wiki texts|Roni Karppinen|1.5h|
+|API Implementation|Roni Karppinen|3h|
+|Writing the tests|Roni Karppinen|3h|
+|Fixing linter bugs|Roni Karppinen|1.5h|
 |API Implementation and fixes|Minttu Ukkola|10h| 
 |Communicating with the team|Minttu Ukkola|1h|
 
