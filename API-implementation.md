@@ -139,7 +139,12 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests.*
+* Functional tests revealed failures when creating Game records that did not have ```description``` and ```image_path``` values. Fixed this by adding ```default=""``` in ```db.py```
+* Also added ```default=""``` to UserGameListing
+* Testing also revealed that when we tried return ```NotFound(description="User not found"), 404```, it caused an error because Flask apparently expects a standard data type in a return tuple. Removing the code fixed the issue.
+* Mistakenly treated ```trade``` object as a dictionary by writing ```status = trade["status"]```. Fixed it by getting status from expected JSON ```data["status"]``` and assigning it to the database object ```trade.status = status```
+
+
 
 ---
 
@@ -270,7 +275,40 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-We have used Gemini Fast to generate docstring template using the prompt "Generate python docstring template with description, inputs, outputs and exceptions"
+We have used Gemini Fast to generate docstring template using the prompt:
+ 
+```Write me a python docstring template with the following titles: Description, Inputs, Outputs and Exceptions```
+
+We also used the same model to generate pytest templates using the prompt:
+```
+Write me a pytest template. Use this code snippet as a base:
+
+"        data = request.json
+        if not data:
+            raise UnsupportedMediaType
+        try:
+            validate(request.json, self.json_schema(), format_checker=draft7_format_checker)
+        except ValidationError as e:
+            raise BadRequest(description=(str(e)))
+
+        username = data["username"]
+        email = data["email"]
+        password = data["password"] # Should this be hashed?
+
+        if User.query.filter_by(username=username).first():
+            raise BadRequest(description="Username already exists")
+        elif User.query.filter_by(email=email).first():
+            raise BadRequest(description="Email already exists")
+
+        user = User(
+            username=username,
+            email=email,
+            password=password
+        )
+        
+"
+```
+
 
 ---
 
