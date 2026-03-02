@@ -316,7 +316,11 @@ Write me a pytest template. Use this code snippet as a base:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |API Implementation|Luan Trieu|3h| 
-|Wiki writing|Luan Trieu|1h| 
+|Wiki writing|Luan Trieu|1.5h|
+|Communicating with team|Luan Trieu|1h|
+|Validating others code and wiki texts|Luan Trieu|1.5h|
+|Writing the tests|Luan Trieu|3h|
+|Fixing linter bugs|Roni Karppinen|1h|
 |Communicating with team|Roni Karppinen|1.5h|
 |Validating others code and wiki texts|Roni Karppinen|1.5h|
 |API Implementation|Roni Karppinen|3h|
