@@ -328,4 +328,4 @@ Write me a pytest template. Use this code snippet as a base:
 |Fixing linter bugs|Roni Karppinen|1.5h|
 |API Implementation and fixes|Minttu Ukkola|10h| 
 |Communicating with the team|Minttu Ukkola|1h|
-
+|Test review and populate test fix|Minttu Ukkola|0.5h|
