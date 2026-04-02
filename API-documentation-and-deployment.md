@@ -163,7 +163,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
-|Configured CSC Pouta and VM for deployment|Minttu|8h|
+|Configured CSC Pouta and VM for deployment|Minttu Ukkola|8h|
 |||| 
 |||| 
 |||| 
