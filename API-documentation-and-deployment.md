@@ -115,7 +115,17 @@ List all components you are using and a description of the role and functionalit
 
 ---
 
-:pencil2: *Add your text here*
+**CSC Pouta**, acts as a Cloud Infrastructure-as-a-Service (Iaas) provider. It hosts the virtual machine and it was chosen because it provides the physical computing resources required to make the application accessible over the public internet. Alternatives would be services like: Amazon Web services, Google Cloud Compute Engine or Microsoft Azure Virtual Machines.
+
+**Ubuntu 24.04**. Linux-based operating system running on the CSC Pouta VM. IT provides the foundational environment, system libraries and package management required to run the server software. It is also stable, secure and well-supported, which are required to execute the web server, process managers, and Python environments. Alternatives to this: Alpine Linux or Windows Server.
+
+**Nginx** as a reverse proxy server facing public internet. It intercepts incoming HTTP/HTTPS requests from users. It serves static assets directly and securely forwards dynamic API requests to the internal Gunicorn server. Python WSGI servers (such as Gunicorn) are not designed to safely handle direct internet traffic and are vulnerable to slow-client attacks. Nginx acts as a highly effiecient buffer, handles security, manages static files faster while also protects the backend application from malicious traffic. Alternatives to this are: Apache HTTP Server and Caddy
+
+**Gunicorn** is a Python Web Server Gateway Interface (WSGI) HTTP server. It acts as the translator between the Nginx web server and the Flask Python application. It manages a pool of worker processes to handle multiple user requests simultaneously. Built-in development server provided by Flask is single-threaded and not secure or efficient enough for production. Gunicorn is used to handle concurrent traffic and translate web requests into Python objects the Gametrade application can process. Alternatives to this: UWSGI, Uvicorn.
+
+**Supervisor**, client/server system that allows users to monitor and control a number of processes on UNIX-like operating systems. In this stack, it is responsible for starting Gunicorn process when the server boots up and monitoring it continuously. Alternatives: systemmd and HashiCorp Nomad.
+
+**Flask** is the Python micro-framework used to build core logic, API endpoints, and user management of the Gametrade application. It provides the essential tools, routing and libraries to build a web application without needing to write low-level network and HTTP protocol parsing code from scratch. Alternatives: Django and FastAPI
 
 ---
 
