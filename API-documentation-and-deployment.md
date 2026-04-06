@@ -178,4 +178,6 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |Creating the diagram|Roni Karppinen|1h| 
 |API documentation and wiki |Roni Karppinen|4.5h| 
 |Understanding the deployment process|Roni Karppinen|0.5h|
+|API documentation and wiki |Luan Trieu|4.5h| 
+|Understanding the deployment process|Luan Trieu|0.5h|
 |||| 
