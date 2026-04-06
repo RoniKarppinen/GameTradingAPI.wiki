@@ -176,6 +176,6 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 |:------: |:----------:|:----------------:|
 |Configured CSC Pouta and VM for deployment|Minttu Ukkola|8h|
 |Creating the diagram|Roni Karppinen|1h| 
-|API documentation and wiki |Roni Karppinen|4h| 
-|Understanding the deployment process|Roni Karppinen|1h|
+|API documentation and wiki |Roni Karppinen|4.5h| 
+|Understanding the deployment process|Roni Karppinen|0.5h|
 |||| 
