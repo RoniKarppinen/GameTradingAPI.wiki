@@ -178,7 +178,7 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: The auxieliary service is command-driven by the client. When the client needs statistics about successful trades, it requests the results from API. The service then reads the trade data, calculates successful trades and total trades and returns compact summary response. This interaction keeps the client lightweight and prevents heavier statistics generation from cluttering regular API request handling. The same service can later be used for caching, or other background analytics tasks.
 
 ---
 
