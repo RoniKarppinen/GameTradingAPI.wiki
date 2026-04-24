@@ -78,13 +78,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 </details>
 
 ---
-
-
-<img width="837" height="1043" alt="image" src="https://github.com/user-attachments/assets/1e202840-d669-4bb2-8746-a684a57b4c59" />
-
-API consumer to analytics endpoint to trade service.
-Trade service to trade model to SQLite.
-Mutation endpoints to invalidate_cache to trade service.
+:pencil2: *Draw your diagram here including a discussion of use cases*
 ---
 
 
@@ -201,7 +195,11 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil2: *Put your diagram here*
+<img width="837" height="1043" alt="image" src="https://github.com/user-attachments/assets/1e202840-d669-4bb2-8746-a684a57b4c59" />
+
+API consumer to analytics endpoint to trade service.
+Trade service to trade model to SQLite.
+Mutation endpoints to invalidate_cache to trade service.
 
 ---
 ## Auxiliary service implementation
