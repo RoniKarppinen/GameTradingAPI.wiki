@@ -250,7 +250,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-successful-count is cached because it is computed aggregate data (successful_trades and total_trades), so caching avoids repeated database reads and recounting. Also cache lifetime is manual, so it is kept until explicitly cleared.
+successful-count is cached because it is computed aggregate data (successful_trades and total_trades), so caching avoids repeated database reads and recounting. Also cache lifetime is manual, so it is kept until explicitly cleared. Manual cache clearing happens after creating table, trade status and deleting game.
 
 ---
 
