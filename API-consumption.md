@@ -63,7 +63,7 @@ You must provide a description of the application. You must clarify which are th
 | Client Feature | API Endpoint | Feature description | HTTP Method |
 |:-------------------:|:------------:|:--------------------:|:--------------------:|
 | Register Account | /api/users/ | Registers a new user account with username, email, and password. | POST |
-| Login | /api/users/<username>/games/ | Authenticates user by checking if their API key allows modifying their game list. | POST |
+| Login | /api/users/<username>/games/ | Logs in the user with provided credentials without API side login logic | POST |
 | View All Available Games | /api/games/ | Fetches and displays all available untraded games. | GET |
 | View My Games | /api/users/<username>/games/ | Fetches and displays all games owned by the logged-in user. | GET |
 | Add Game | /api/users/<username>/games/ | Adds a new game to the user's inventory (uses CheapShark API). | POST |
