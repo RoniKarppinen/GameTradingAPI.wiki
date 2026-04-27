@@ -242,7 +242,7 @@ Mutation endpoints to invalidate_cache to trade service.
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+:pencil: We used VS code's chat window to do the missing docstrings to use our docstring layout and validated the output manually. We used model Claude Haiku 4.5 model and used the prompt "Create the missing docstrings for our project and make them follow our previous docstring format".
 
 ---
 
