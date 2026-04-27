@@ -60,6 +60,23 @@ You must provide a description of the application. You must clarify which are th
 
 ---
 :pencil2:The Game Trading CLI is a client application that allows users to interact with the Game Trade API and use its resources. This Client was built to provide fast and lightweight tool to use the API and was enhanced with Rich library to make it look nice and clean for the user. 
+| Client Feature | API Endpoint | Feature description | HTTP Method |
+|:-------------------:|:------------:|:--------------------:|:--------------------:|
+| Register Account | /api/users/ | Registers a new user account with username, email, and password. | POST |
+| Login | /api/users/<username>/games/ | Authenticates user by checking if their API key allows modifying their game list. | POST |
+| View All Available Games | /api/games/ | Fetches and displays all available untraded games. | GET |
+| View My Games | /api/users/<username>/games/ | Fetches and displays all games owned by the logged-in user. | GET |
+| Add Game | /api/users/<username>/games/ | Adds a new game to the user's inventory (uses CheapShark API). | POST |
+| Delete Game | /api/users/<username>/games/<game_id>/ | Deletes a specific game from the logged-in user's inventory. | DELETE |
+| Create Trade Request | /api/users/<username>/trades/ | Proposes a trade offering the user's game for a target game. | POST |
+| Handle Trade Request | /api/users/<username>/trades/<trade_id>/ | Updates an existing trade status to either Accepted or Declined. | PUT |
+| View All Users | /api/users/ | Fetches and displays a list of all registered users in the hub. | GET |
+| View User Details | /api/users/<username>/ | Fetches and displays specific information about a single user. | GET |
+| View Trade Details | /api/trades/<trade_id>/ | Fetches and displays details and status of a specific trade request. | GET |
+| View Game Details | /api/games/<game_id>/ | Fetches and displays detailed information about a specific game. | GET |
+| View All Trades | /api/trades/ | Fetches and displays a list of all trade requests in the system. | GET |
+| View Trade Analytics | /api/trades/successful-count/ | Retrieves and displays the number of successful and total trades. | GET |
+| Delete User | /api/users/<username>/ | Deletes the specified user account from the system and logs out. | DELETE |
 
 ---
 
