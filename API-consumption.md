@@ -276,5 +276,6 @@ Mutation endpoints to invalidate_cache to trade service.
 |Auxiliary service, cache|Luan Trieu|5h| 
 |Bug fixes|Luan Trieu|2h| 
 |Documentation|Luan Trieu|1h| 
-|||| 
-|||| 
+|Auxiliary service and cache|Roni Karppinen|5h|
+|Bug fixes and tests, docstrings|Roni Karppinen|2h|
+|Documentation|Roni Karppinen|1h| 
