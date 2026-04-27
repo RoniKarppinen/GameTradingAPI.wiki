@@ -97,7 +97,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 :pencil2: *Draw your diagram here including a discussion of use cases*
-
+Logged-in user can do everything that Unauthenticated user can do. Add game also uses external CheapShark API.
 <img width="819" height="1070" alt="UseCase" src="https://github.com/user-attachments/assets/c73ac2a7-cffc-4e64-99f3-4ac1ec01a2b1" />
 
 ---
