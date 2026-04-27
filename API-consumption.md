@@ -108,6 +108,22 @@ Logged-in user can do everything that Unauthenticated user can do. Add game also
 ### GUI layout
 
 <details>
+<img width="279" height="466" alt="0_start" src="https://github.com/user-attachments/assets/c89090c0-9ff4-4532-908d-eb82ba59c773" />
+<img width="695" height="115" alt="1" src="https://github.com/user-attachments/assets/44c87051-bb92-40a1-acc5-bf2c8bf4a6f7" />
+<img width="618" height="84" alt="2" src="https://github.com/user-attachments/assets/fb539a62-d4df-4b65-b248-c36c3cd3a5d0" />
+<img width="517" height="253" alt="3" src="https://github.com/user-attachments/assets/ac15248c-8db4-443d-bf23-d7cb1d7a273f" />
+<img width="380" height="122" alt="4" src="https://github.com/user-attachments/assets/f8bb7fea-f5ac-4274-a35c-f4db7bcd7e8f" />
+<img width="1081" height="146" alt="5" src="https://github.com/user-attachments/assets/e5dc6770-5c39-4580-a511-69d0c3817ed2" />
+<img width="456" height="60" alt="6" src="https://github.com/user-attachments/assets/1cd15cc0-ba9c-46c1-8646-3c9d497a7a4f" />
+<img width="446" height="84" alt="7" src="https://github.com/user-attachments/assets/11226f9f-d197-418b-af7f-6c013671073b" />
+<img width="1093" height="102" alt="8" src="https://github.com/user-attachments/assets/b648be61-9235-450b-b7e0-c2d4f735bbbf" />
+<img width="390" height="267" alt="9" src="https://github.com/user-attachments/assets/242a18c3-e020-4cf7-91e8-ec3c13813239" />
+<img width="1101" height="115" alt="10" src="https://github.com/user-attachments/assets/750515c7-fe0b-46cd-80fb-d78ff277f2e4" />
+<img width="1110" height="157" alt="11" src="https://github.com/user-attachments/assets/b69108f1-e65a-463c-8b33-e580b94afff9" />
+<img width="1110" height="197" alt="12" src="https://github.com/user-attachments/assets/9e4fcba7-1db0-43b5-9115-9640df7564ad" />
+<img width="491" height="427" alt="13" src="https://github.com/user-attachments/assets/3b9d56f9-5c5a-4381-9e98-b1432bc83134" />
+<img width="1110" height="97" alt="14" src="https://github.com/user-attachments/assets/48abdd09-853b-4c59-a569-003978b6333e" />
+
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
 </summary>
