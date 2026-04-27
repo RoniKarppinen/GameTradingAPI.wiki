@@ -260,7 +260,7 @@ Mutation endpoints to invalidate_cache to trade service.
 ---
 
 :pencil: We used VS code's chat window to do the missing docstrings to use our docstring layout and validated the output manually. We used model Claude Haiku 4.5 model and used the prompt "Create the missing docstrings for our project and make them follow our previous docstring format".
-
+:pencil: Used Gemini Fast to generate table for client features, http methods etc. based on the table structure in API section of the wiki and client code. 
 ---
 
 # Resources allocation
