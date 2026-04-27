@@ -66,7 +66,7 @@ You must provide a description of the application. You must clarify which are th
 | Login | /api/users/username/games/ | Logs in the user with provided credentials without API side login logic | POST |
 | View All Available Games | /api/games/ | Fetches and displays all available untraded games. | GET |
 | View My Games | /api/users/username/games/ | Fetches and displays all games owned by the logged-in user. | GET |
-| Add Game | /api/users/username/games/ | Adds a new game to the user's inventory (uses CheapShark API). | POST |
+| Add Game | /api/users/username/games/ | Adds a new game to the user's inventory (also uses CheapShark API). | POST |
 | Delete Game | /api/users/username/games/<game_id>/ | Deletes a specific game from the logged-in user's inventory. | DELETE |
 | Create Trade Request | /api/users/username/trades/ | Proposes a trade offering the user's game for a target game. | POST |
 | Handle Trade Request | /api/users/username/trades/<trade_id>/ | Updates an existing trade status to either Accepted or Declined. | PUT |
