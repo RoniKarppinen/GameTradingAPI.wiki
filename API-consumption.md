@@ -70,7 +70,7 @@ You must provide a description of the application. You must clarify which are th
 | Delete Game | /api/users/username/games/<game_id>/ | Deletes a specific game from the logged-in user's inventory. | DELETE |
 | Create Trade Request | /api/users/username/trades/ | Proposes a trade offering the user's game for a target game. | POST |
 | Handle Trade Request | /api/users/username/trades/<trade_id>/ | Updates an existing trade status to either Accepted or Declined. | PUT |
-| View All Users | /api/users/ | Fetches and displays a list of all registered users in the hub. | GET |
+| View All Users | /api/users/ | Fetches and displays a list of all registered users. | GET |
 | View User Details | /api/users/username/ | Fetches and displays specific information about a single user. | GET |
 | View Trade Details | /api/trades/<trade_id>/ | Fetches and displays details and status of a specific trade request. | GET |
 | View Game Details | /api/games/<game_id>/ | Fetches and displays detailed information about a specific game. | GET |
