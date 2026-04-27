@@ -106,8 +106,6 @@ Logged-in user can do everything that Unauthenticated user can do. Add game also
 
 ## Client design
 ### GUI layout
-
-<details>
 <img width="279" height="466" alt="0_start" src="https://github.com/user-attachments/assets/c89090c0-9ff4-4532-908d-eb82ba59c773" />
 <img width="695" height="115" alt="1" src="https://github.com/user-attachments/assets/44c87051-bb92-40a1-acc5-bf2c8bf4a6f7" />
 <img width="618" height="84" alt="2" src="https://github.com/user-attachments/assets/fb539a62-d4df-4b65-b248-c36c3cd3a5d0" />
@@ -123,6 +121,8 @@ Logged-in user can do everything that Unauthenticated user can do. Add game also
 <img width="1110" height="197" alt="12" src="https://github.com/user-attachments/assets/9e4fcba7-1db0-43b5-9115-9640df7564ad" />
 <img width="491" height="427" alt="13" src="https://github.com/user-attachments/assets/3b9d56f9-5c5a-4381-9e98-b1432bc83134" />
 <img width="1110" height="97" alt="14" src="https://github.com/user-attachments/assets/48abdd09-853b-4c59-a569-003978b6333e" />
+<details>
+
 
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
