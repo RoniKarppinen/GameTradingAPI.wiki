@@ -273,8 +273,8 @@ Mutation endpoints to invalidate_cache to trade service.
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Auxiliary service, cache|Luan Trieu|5h| 
+|Bug fixes|Luan Trieu|2h| 
+|Documentation|Luan Trieu|1h| 
 |||| 
 |||| 
