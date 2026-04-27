@@ -76,7 +76,7 @@ You must provide a description of the application. You must clarify which are th
 | View Game Details | /api/games/<game_id>/ | Fetches and displays detailed information about a specific game. | GET |
 | View All Trades | /api/trades/ | Fetches and displays a list of all trade requests in the system. | GET |
 | View Trade Analytics | /api/trades/successful-count/ | Retrieves and displays the number of successful and total trades. | GET |
-| Delete User | /api/users/<username>/ | Deletes the specified user account from the system and logs out. | DELETE |
+| Delete User | /api/users/username/ | Deletes the specified user account from the system and logs out. | DELETE |
 
 ---
 
