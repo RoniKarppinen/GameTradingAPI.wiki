@@ -59,7 +59,7 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+:pencil2:The Game Trading CLI is a client application that allows users to interact with the Game Trade API and use its resources. This Client was built to provide fast and lightweight tool to use the API and was enhanced with Rich library to make it look nice and clean for the user. 
 
 ---
 
