@@ -122,7 +122,8 @@ Relations
 -	Trade request links to exactly two trade listings and two users.
 
 
-<img width="526" height="588" alt="diagram" src="https://github.com/user-attachments/assets/a0194612-f8b9-4956-a8ac-224daf98069d" />
+<img width="779" height="764" alt="ConceptDiagram drawio" src="https://github.com/user-attachments/assets/a9da8f61-e43f-48cf-8b21-bbd104eff138" />
+
 
 ---
 
