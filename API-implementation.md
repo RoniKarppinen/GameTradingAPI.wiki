@@ -63,7 +63,6 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |Game Item       |/api/games/<game:game>/              |Retrieves information about a specific game by its ID.                      |GET                      |Yes (GameItem)             |
 |Send Trade Request       |/api/trades/              |Creates a new trade request                    |POST                      |Yes (SendTradeRequest)             |
 |Trade Item       |/api/trades/<trade:trade>/              |Updates the status of an existing trade (Pending, Accepted, Declined)                      |PUT                      |Yes (TradeItem)            |
-|Login ||||Not yet|
 
 
 ---
