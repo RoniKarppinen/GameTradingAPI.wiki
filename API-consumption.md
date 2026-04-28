@@ -130,7 +130,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 <img width="1081" height="146" alt="5" src="https://github.com/user-attachments/assets/e5dc6770-5c39-4580-a511-69d0c3817ed2" />
 <img width="456" height="60" alt="6" src="https://github.com/user-attachments/assets/1cd15cc0-ba9c-46c1-8646-3c9d497a7a4f" />
 <img width="446" height="84" alt="7" src="https://github.com/user-attachments/assets/11226f9f-d197-418b-af7f-6c013671073b" />
-<img width="1093" height="102" alt="8" src="https://github.com/user-attachments/assets/b648be61-9235-450b-b7e0-c2d4f735bbbf" />
+<img width="821" height="132" alt="8" src="https://github.com/user-attachments/assets/87cf0930-2853-44b0-96cb-1e3875b79f91" />
 <img width="390" height="267" alt="9" src="https://github.com/user-attachments/assets/242a18c3-e020-4cf7-91e8-ec3c13813239" />
 <img width="1101" height="115" alt="10" src="https://github.com/user-attachments/assets/750515c7-fe0b-46cd-80fb-d78ff277f2e4" />
 <img width="1110" height="157" alt="11" src="https://github.com/user-attachments/assets/b69108f1-e65a-463c-8b33-e580b94afff9" />
