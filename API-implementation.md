@@ -267,8 +267,13 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
-
+:pencil2: Authentication is done using API keys that are passed with the header. When user registers, a token using secrets is generated and hashed using hashlib, it is then stored to the database. The API provides the user with their API key as response to the registration. @require_user_key decorator is used to protect user-specific routes so other users can not affect wrong users games or trades etc.
+Protected routes:
+Deleting an account: DELETE /api/users/<user:user>/
+Adding a game listing: POST /api/users/<user:user>/games/
+Deleting a game listing: DELETE /api/users/<user:user>/games/<game:game>/
+Creating a trade request: POST /api/users/<user:user>/trades/
+Updating a trade status: PUT /api/users/<user:user>/trades/<trade:trade>/
 ---
 
 # Use of AI
