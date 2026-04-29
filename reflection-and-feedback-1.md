@@ -58,11 +58,11 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 <bloquote>
 
-
+Explain how you would improve your RESTful API and your client application. Try to develop the ideas, and explain why each improvement is needed 
 </bloquote>
 
 </details>
-Explain how you would improve your RESTful API and your client application. Try to develop the ideas, and explain why each improvement is needed 
+
 ---
 
 
