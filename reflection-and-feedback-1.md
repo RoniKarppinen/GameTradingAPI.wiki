@@ -87,7 +87,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+:pencil2: I feel like I would have planned my work better. I would have timed it better to align with other members of the group and would have planned what I do more. I felt like I tried things out but if I would have planned my work better and not just trying stuff around, I would have saved some working hours.
 
 ---
 
