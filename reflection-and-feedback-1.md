@@ -57,7 +57,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 </summary>
 
 <bloquote>
-GUI would be better for end users due to being easier to use. CLI is great for developers but normal user might find it hard to use. In addition, API keys could be replaced with different authentication method so revoking the API key is easier. 
+
 
 </bloquote>
 
@@ -67,7 +67,7 @@ GUI would be better for end users due to being easier to use. CLI is great for d
 
 
 
-:pencil2: *Write here your text*
+:pencil2: GUI would be better for end users due to being easier to use. CLI is great for developers but normal user might find it hard to use. In addition, API keys could be replaced with different authentication method so revoking the API key is easier. 
 
 ---
 
