@@ -108,7 +108,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: I feel like we had different life schedules and worked on the project different times so it might affected the synergy, but the communication was spot on and helped with our way of working. I feel like caching was hardest part to me to understand and had to review other's code and understand it. Luckily, they were keen to help to understand the caching, deployment and authentication.
 
 ---
 
@@ -128,7 +128,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: I feel like using AWS or Azure would be great for this course. If students would learn to use industry standard cloud services, they would have better chance at getting summer jobs etc.
 
 ---
 
