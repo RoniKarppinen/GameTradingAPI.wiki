@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+:pencil2: Roni Karppinen
 
 ---
 ## Future Work
@@ -57,7 +57,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 </summary>
 
 <bloquote>
-Explain how you would improve your RESTful API and your client application. Try to develop the ideas, and explain why each improvement is needed
+GUI would be better for end users due to being easier to use. CLI is great for developers but normal user might find it hard to use. In addition, API keys could be replaced with different authentication method so revoking the API key is easier. 
 
 </bloquote>
 
