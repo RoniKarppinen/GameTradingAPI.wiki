@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+:pencil2: Minttu Ukkola
 
 ---
 ## Future Work
@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: The API could be more flexible with what you need to input when requesting specific user for example, not just id or username, but both. It also could have login resource to check the user credentials when using clients login feature, current implementation is very "hacky". The API could have more options displaying certain information, like find all user that offer certain game for example, the list goes on. Client as CLI is only a proof of concept
 
 ---
 
