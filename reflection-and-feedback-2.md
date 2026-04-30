@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: The API could be more flexible with what you need to input when requesting specific user for example, not just id or username, but both. It also could have login resource to check the user credentials when using clients login feature, current implementation is very "hacky". The API could have more options displaying certain information, like find all user that offer certain game for example, the list goes on. Client as CLI is only a proof of concept
+:pencil2: The API could be more flexible with what you need to input when requesting specific user for example, not just id or username, but both. It also could have login resource to check the user credentials when using clients login feature, current implementation is very "hacky" and relies on somewhat unrelated resource. The API could have more options displaying certain information, like find all user that offer certain game for example, the list goes on. Client as CLI is only a demonstration. In its current form it is really "janky" to use with constant requests of lists containing ID:s to use in other functions. CLIs themselves are rarely marketable so in a real-world scenario I would never offer it as a product for this type of platform, but rather implement proper desktop application or webpage for it.
 
 ---
 
@@ -87,7 +87,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+:pencil2: If I started this project after the course and if the time and other restrictions would be the same I would ditch all fun ideas (like game based client, or blazor implementation I tried) and just follow exercise examples right from the start and end up with a boring CLI again, but would have more time to polish end product. I also would try to distribute the programming work to more bite-sized smaller features to implement, so that everyone could participate more on each task.
 
 ---
 
