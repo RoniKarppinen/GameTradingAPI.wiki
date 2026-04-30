@@ -87,7 +87,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: If I started this project after the course and if the time and other restrictions would be the same I would ditch all fun ideas (like game based client, or blazor implementation I tried) and just follow exercise examples right from the start and end up with a boring CLI again, but would have more time to polish end product. I also would try to distribute the programming work to more bite-sized smaller features to implement, so that everyone could participate more on each task.
+:pencil2: If I started this project after the course and if the time and other restrictions would be the same I would ditch all fun ideas (like game based client, or blazor implementation I tried) and just follow exercise examples right from the start and end up with a boring CLI again, but would have more time to polish the end product. I also would try to distribute the programming work to more bite-sized smaller features to implement, so that everyone could participate more on each task.
 
 ---
 
@@ -108,7 +108,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: The hardest part was to think about all the features that are needed to follow the plan of what the API could be and should have, for example, to make a trade request, what can the user do exactly and what information they should have available. One of the hard parts was also keep track on each potential error the implementation could have, a lot of time went to testing and still some problems managed to emerge after. I know saying this is beating a dead horse but I will die on this hill with this one: restrictions and requirements for each deliverable where once again convoluted and placed in multiple places and/or with slightly different wording which made it hard for me to keep track on things that were required. The easiest part (after certain cascade logic shenanigans) was to setup the database, this could be because we managed to keep the structure it so simple, as I am not that fluid with relational databases. I also found it really easy to work with my teammates, they were active, answered quickly and delivered what was promised on time.
 
 ---
 
@@ -128,7 +128,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: The course pacing is overall really good (maybe a bit backloaded with work at the end). I think the
 
 ---
 
