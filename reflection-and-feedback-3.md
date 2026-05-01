@@ -45,9 +45,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 ## Student name
 ---
 
-
-
-:pencil2: *Write the name of the student that wrote this section*
+Luan Trieu
 
 ---
 ## Future Work
@@ -65,9 +63,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
-
-
-:pencil2: *Write here your text*
+I would completely replace the current CLI with a graphical desktop application or a web page. While CLI is nice for developers, it might be unintuitive for a normal user. Also adding a webhook system to send notifications when their trade status changes from "Pending" to "Accepted" would've been nice too.
 
 ---
 
@@ -86,8 +82,7 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
-:pencil2: *Write here your text*
+I would've changed how we managed our time and maybe communication. We could've had a discussion about everyone's schedule at the start. For example, I informed the team way too late that I had a trip coming up, which might've disrupted our workflow a bit and caused unnecessary stress. Also our 4th member suddenly dropped out of this course, because they did not have time. I also feel like we could've communicated about our schedule better during the deadlines. On few deadlines we tried to do chunks of tasks all at once rather than working on smaller bits more consistently throughout the weeks. But in the end everything worked perfectly fine.
 
 ---
 
@@ -108,7 +103,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+Looking back at the project, I wouldn't say there was any single aspect that was overwhelmingly difficult, nor was anything really easy. My tasks were moderate level. However, I think I would've struggled with building the client. Thankfully one of our team members really understood the client side and handled it well.
 
 ---
 
@@ -127,8 +122,7 @@ Make sincere comments about the course. How this course could be improved? What 
 </details>
 
 ---
-
-:pencil2: *Write here your text*
+The pacing of the course in general was good, except for the last exercise. The heavy focus on linting and docstrings were bit annoying as they were time-consuming.
 
 ---
 
