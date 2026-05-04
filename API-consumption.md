@@ -156,7 +156,9 @@ Draw the screen workflow of your client (show the possible screens that you can 
 
 </details>
 
-<img width="1500" height="600" alt="WD" src="https://github.com/user-attachments/assets/950a6a7c-c146-4111-b6c9-ba9178fd1576" />
+
+<img width="2392" height="1164" alt="SWD" src="https://github.com/user-attachments/assets/ae795c62-8309-4ff5-82d8-2b4da83bb262" />
+
 
 ---
 
