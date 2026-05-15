@@ -249,7 +249,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-successful-count is cached because it is computed aggregate data (successful_trades and total_trades), so caching avoids repeated database reads and recounting. Also cache lifetime is manual, so it is kept until explicitly cleared. Manual cache clearing happens after creating table, trade status and deleting game.
+Caching is implemented exclusively in the auxiliary service for the /api/analytics/successful-count/ endpoint. It stores computed aggregate data to avoid repeated database and network reads. Main API GET endpoints are not cached, as live inventory and pending trade require real-time consistency. Manual cache invalidation is triggered via a POST /api/analytics/invalidate/ request from the main API. This occurs immediately whenever a user creates a trade, updates a trade status, or deletes a game.
 
 ---
 
