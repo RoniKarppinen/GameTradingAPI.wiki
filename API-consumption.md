@@ -75,7 +75,7 @@ You must provide a description of the application. You must clarify which are th
 | View Trade Details | /api/trades/<trade_id>/ | Fetches and displays details and status of a specific trade request. | GET |
 | View Game Details | /api/games/<game_id>/ | Fetches and displays detailed information about a specific game. | GET |
 | View All Trades | /api/trades/ | Fetches and displays a list of all trade requests in the system. | GET |
-| View Trade Analytics | /api/trades/successful-count/ | Retrieves and displays the number of successful and total trades. | GET |
+| View Trade Analytics | /api/analytics/successful-count/ | Retrieves and displays the number of successful and total trades. | GET |
 | Delete User | /api/users/username/ | Deletes the specified user account from the system and logs out. | DELETE |
 
 ---
@@ -218,8 +218,9 @@ You must provide a description of the service. You must clarify which are the go
 </details>
 
 ---
+The auxiliary service is an independent microservice that calculates trade statistics. When the client needs trade metrics, it queries the auxiliary service directly. The service retrieves the raw data from the main API, processes it to count the total and "Accepted" trades and returns a summarized response.
 
-:pencil2: The auxieliary service is command-driven by the client. When the client needs statistics about successful trades, it requests the results from API. The service then reads the trade data, calculates successful trades and total trades and returns compact summary response. This interaction keeps the client lightweight and prevents heavier statistics generation from cluttering regular API request handling. The same service can later be used for caching, or other background analytics tasks.
+The service temporarily caches these calculations. The main API actively notifies the auxiliary service to clear this stored data whenever a user makes a change that affects trades.
 
 ---
 
@@ -238,12 +239,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 </details>
 
 ---
-
-<img width="837" height="1043" alt="image" src="https://github.com/user-attachments/assets/1e202840-d669-4bb2-8746-a684a57b4c59" />
-
-API consumer to analytics endpoint to trade service.
-Trade service to trade model to SQLite.
-Mutation endpoints to invalidate_cache to trade service.
+<img width="513" height="380" alt="image" src="https://github.com/user-attachments/assets/14312bd8-0000-4d6f-a079-f4cd0aad6e9a" />
 
 ---
 ## Auxiliary service implementation
@@ -295,7 +291,7 @@ Mutation endpoints to invalidate_cache to trade service.
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Auxiliary service, cache|Luan Trieu|5h| 
+|Auxiliary service, cache|Luan Trieu|7h| 
 |Bug fixes|Luan Trieu|2h| 
 |Documentation|Luan Trieu|1h| 
 |Auxiliary service and cache|Roni Karppinen|5h|
