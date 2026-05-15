@@ -54,17 +54,18 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
 
-|  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
-|:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|User Registration       |/api/users/              |Registers a new user with a unique username and email.                      |POST                      |Yes (UserRegistration)             |
-|User Delete       |/api/users/delete/              |Deletes a user account and the games associated with the user if a game hasn't been traded                      |DELETE                      |Yes (UserDelete)             |
-|Game Collection       |/api/games/              |Lists all untraded games currently available.                      |GET                      |Yes (GameCollection)             |
-|User Game Listing       |/api/user/<user:user>/games/              |Lists, creates, or deletes game listings for a specific user.                      |GET, POST, DELETE                      |Yes (UserGameListing)             |
-|Game Item       |/api/games/<game:game>/              |Retrieves information about a specific game by its ID.                      |GET                      |Yes (GameItem)             |
-|Send Trade Request       |/api/trades/              |Creates a new trade request                    |POST                      |Yes (SendTradeRequest)             |
-|Trade Item       |/api/trades/<trade:trade>/              |Updates the status of an existing trade (Pending, Accepted, Declined)                      |PUT                      |Yes (TradeItem)            |
-
-
+| Resource name         | Resource url                                  | Resource description                                                                                                                   | Supported Methods | Implemented               |
+|:---------------------:|:---------------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|:-------------------------:|
+| User Collection       | /api/users/                                   | Registers a new user with a unique username and email, or retrieves a list of all registered users.                                    | GET, POST         | Yes (UserCollection)      |
+| User Item             | /api/users/<user:user>/                       | Retrieves information about a specific user, or deletes a user account and the games associated with the user if a game hasn't been traded. | GET, DELETE       | Yes (UserItem)            |
+| Game Collection       | /api/games/                                   | Lists all untraded games currently available.                                                                                          | GET               | Yes (GameCollection)      |
+| Game Item             | /api/games/<game:game>/                       | Retrieves information about a specific game by its ID.                                                                                 | GET               | Yes (GameItem)            |
+| Trade Collection      | /api/trades/                                  | Retrieves a list of all trade requests.                                                                                                | GET               | Yes (TradeCollection)     |
+| Trade Item            | /api/trades/<trade:trade>/                    | Retrieves detailed information about a specific trade request by its ID.                                                               | GET               | Yes (TradeItem)           |
+| User Game Collection  | /api/users/<user:user>/games/                 | Lists or creates game listings for a specific user.                                                                                    | GET, POST         | Yes (UserGameCollection)  |
+| User Game Item        | /api/users/<user:user>/games/<game:game>/     | Deletes a specific game from a user's listing.                                                                                         | DELETE            | Yes (UserGameItem)        |
+| User Trade Collection | /api/users/<user:user>/trades/                | Creates a new trade request.                                                                                                           | POST              | Yes (UserTradeCollection) |
+| User Trade Item       | /api/users/<user:user>/trades/<trade:trade>/  | Updates the status of an existing trade (Pending, Accepted, Declined).                                                                 | PUT               | Yes (UserTradeItem)       |
 ---
 
 ## Basic implementation
