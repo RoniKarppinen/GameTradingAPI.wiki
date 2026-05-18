@@ -299,3 +299,4 @@ Provide a diagram that shows how the service communicates with other parts in th
 |Documentation|Roni Karppinen|1h| 
 |Client implementation|Minttu Ukkola|10h|
 |Client description|Minttu Ukkola|2.5h|
+|Auxiliary service demo and deployment|Minttu Ukkola|3h|
