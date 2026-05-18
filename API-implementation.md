@@ -250,8 +250,7 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 ---
 
-Caching is implemented exclusively in the auxiliary service for the /api/analytics/successful-count/ endpoint. It stores computed aggregate data to avoid repeated database and network reads. Main API GET endpoints are not cached, as live inventory and pending trade require real-time consistency. Manual cache invalidation is triggered via a POST /api/analytics/invalidate/ request from the main API. This occurs immediately whenever a user creates a trade, updates a trade status, or deletes a game.
-
+Caching is implemented in two places. In the main API, the GET /api/games endpoint is cached indefinitely using Flask-Caching FileSystemCache. A timeout is not used because every mutation that affects the game collection, such as adding a game, deleting a game or accepting a trade, triggers manual cache invalidation immediately, keeping cache always consistent with the database. All other GET endpoints in the main API are not caches, as they either serve per-user data or trade details where caching would not be worthwhile. In  the auxiliary analytics service, the GET /api/analytics/successful-count/ endpoint caches a computed summary of trade statistics in memory to avoid repeated HTTP and database reads. It's cleared via POST /api/analytics(invalidate/ request sent by the main API whenever a trade is created, a trade status is updated or a game is deleted.
 ---
 
 ### Authentication
