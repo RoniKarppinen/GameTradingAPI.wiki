@@ -222,6 +222,8 @@ The auxiliary service is an independent microservice that calculates trade stati
 
 The service temporarily caches these calculations. The main API actively notifies the auxiliary service to clear this stored data whenever a user makes a change that affects trades.
 
+The goal of this service is to offload the main API of the analytics logic, and separate it from the more trade handling -centered main API. While this is somewhat a proof of concept, if more complex analytics service was introduced, this distribution might prove beneficial in order to avoid overloading the main API.
+
 ---
 
 ### Functional requirements
